@@ -18,7 +18,7 @@ packages:
   - tests/fixtures/*
 
 overrides:
-  rolldown: 1.3.3
+  rolldown: 1.4.0
 
 onlyBuiltDependencies:
   - esbuild
@@ -27,7 +27,7 @@ catalogs:
   dev:
     "@eslint/config-inspector": 3.5.0
     "@types/eslint-plugin-jsx-a11y": 6.10.1
-    "@types/node": 26.6.7
+    "@types/node": 26.6.11
     "@typescript-eslint/rule-tester": 8.74.0
     chokidar: 5.0.0
     eslint-typegen: 2.3.2
@@ -35,7 +35,7 @@ catalogs:
     publint: 0.3.25
     semver: 7.8.6
     synckit: 0.12.3
-    tsdown: 0.23.7
+    tsdown: 0.23.8
     tsx: 4.23.15
     typescript: 6.0.3
     vitest: 4.1.12
@@ -61,8 +61,8 @@ catalogs:
     eslint-plugin-vuejs-accessibility: 2.6.3
     prettier-plugin-astro: 0.14.1
     tailwindcss: 3.4.19
-    unocss: 66.13.0
-    vue: 3.5.46
+    unocss: 66.13.1
+    vue: 3.5.47
 
   prod:
     "@antfu/install-pkg": 2.1.0
@@ -92,9 +92,9 @@ catalogs:
     eslint-plugin-vue: 10.12.1
     eslint-plugin-yml: 3.10.0
     eslint-processor-vue-blocks: 2.0.0
-    globals: 17.14.0
+    globals: 17.15.0
     local-pkg: 1.2.1
     parse-gitignore: 2.0.0
     toml-eslint-parser: 1.0.3
-    vue-eslint-parser: 10.4.2
+    vue-eslint-parser: 10.5.1
     yaml-eslint-parser: 2.1.0
